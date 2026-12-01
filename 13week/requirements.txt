@@ -1,0 +1,15 @@
+# 학칙 RAG 슬랙 봇 — 이 파일 하나로 설치됩니다 (pip install -r requirements.txt)
+# 기준 코드는 -r ../requirements.txt 로 13주차 상위 폴더의 패키지 목록을 함께 읽었지만,
+# 이 저장소에는 상위 파일이 없어서 필요한 패키지를 모두 여기에 적었습니다.
+
+python-dotenv              # .env 읽기
+langchain[mcp]             # langchain.mcp.MCPAdapter (bot_graph.py 가 MCP 서버에 붙을 때)
+langchain-core
+langchain-community        # FAISS 벡터 저장소 · PyPDFLoader
+langchain-ollama           # ChatOllama · OllamaEmbeddings
+langchain-text-splitters   # build_my_index.py — 재귀 분할
+langgraph                  # bot_graph.py — 분기 그래프 · 체크포인터 · interrupt
+faiss-cpu                  # 벡터 인덱스
+pypdf                      # build_my_index.py — 학칙.pdf 읽기
+fastmcp                    # mcp_server.py — MCP 도구 서버
+slack_bolt                 # slack_agent_bot.py — Socket Mode 봇

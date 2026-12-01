@@ -1,0 +1,19 @@
+# 키 · 토큰
+.env
+
+# RAG 자료 원본과 인덱스 (학교 문서는 올리지 않음)
+my_data/
+index_my/
+index_pdf/
+data/
+**/my_data/
+**/index_my/
+*.pdf
+notes.json
+counsel.json
+
+# 다시 만들 수 있는 것
+venv/
+__pycache__/
+*.pyc
+.langgraph_api/
